@@ -1,0 +1,59 @@
+name: Feature Request
+description: Proposer une nouvelle fonctionnalité
+title: "[FEATURE] "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de proposer une amélioration ! 💡
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Quel problème résout cette feature ?
+      description: Une description claire du problème
+      placeholder: Je suis toujours frustré quand...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solution proposée
+      description: Comment imaginez-vous la solution ?
+      placeholder: Je voudrais pouvoir...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considérées
+      description: Y a-t-il d'autres façons de résoudre ce problème ?
+      placeholder: J'ai aussi pensé à...
+
+  - type: textarea
+    id: mockups
+    attributes:
+      label: Mockups / Designs
+      description: Si vous avez des visuels, partagez-les ici
+      placeholder: Glissez vos images ici...
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priorité
+      options:
+        - Low (Nice to have)
+        - Medium (Would improve UX)
+        - High (Critical feature)
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Contexte additionnel
+      description: Toute autre information pertinente
